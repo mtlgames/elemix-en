@@ -10,6 +10,15 @@ patching steps. The patched ROM is 8 MiB.
 **Found a bug?** [Report it](../../issues/new/choose): untranslated text, typos, overflow, crashes. Attaching a savestate
 helps most.
 
+## Screenshots
+
+<p>
+  <img src="docs/screenshots/01-story.png" alt="Story" width="49%">
+  <img src="docs/screenshots/02-title.png" alt="Title" width="49%">
+  <img src="docs/screenshots/03-gameplay.png" alt="Gameplay" width="49%">
+  <img src="docs/screenshots/04-options.png" alt="Options" width="49%">
+</p>
+
 ## Translation status
 | Part | Status |
 |---|---|
